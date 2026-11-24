@@ -30,6 +30,7 @@
 
   <!-- Favicons and App Icons for Google Search & Browsers -->
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
@@ -41,6 +42,13 @@
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://upicalc.in/#website",
+        "name": "UPICalc",
+        "alternateName": ["UPICalc.in", "UPI Calc"],
+        "url": "https://upicalc.in/"
+      },
       {
         "@type": "WebApplication",
         "@id": "https://upicalc.in/#app",
@@ -227,6 +235,7 @@
               <option value="p2m">Regular merchant (P2M) — 0.4%, cap ₹300</option>
               <option value="capital">Capital market / Broking / Mutual Fund — 0.02%, cap ₹300</option>
               <option value="special">Special sector (Fuel / Railways / Telecom / Utilities) — Flat ₹5</option>
+              <option value="b2b">B2B / Wholesale (Merchant-to-Merchant) — Flat ₹5</option>
               <option value="small">Small merchant (≤ ₹1 lakh/month) — 0% FREE</option>
               <option value="p2p">P2P transfer (person to person) — 0% FREE</option>
             </select>
@@ -406,7 +415,7 @@
         <p class="section-sub">A complete look at UPI merchant charges, thresholds, exemptions and the timeline — so you know exactly what applies and what doesn't.</p>
 
         <div class="info-box warning">
-          <strong>Important &amp; Current Status:</strong> MDR is a merchant processing charge — it is <strong>not</strong> a government tax. Currently, <strong>zero-MDR continues for all transactions</strong> during the festive deferment period until NPCI formally announces the revised post-Diwali implementation date. Customers are never charged MDR directly.
+          <strong>Important &amp; Current Status:</strong> MDR is a merchant processing charge — it is <strong>not</strong> a government tax. Currently, <strong>zero-MDR continues for all transactions</strong> while NPCI, RBI, and the Ministry of Finance review representations from retail and distributor trade bodies. Customers are never charged MDR directly.
         </div>
 
         <!-- MDR Reference Table -->
@@ -453,6 +462,7 @@
             <tbody>
               <tr><td class="td-amount">Standard retail / E-commerce</td><td class="td-charge">0.40%</td><td>₹300</td><td>Most merchant transactions above ₹2,000</td></tr>
               <tr><td class="td-amount">Small merchants (≤₹1L/month)</td><td class="td-free">0% (Free)</td><td>—</td><td>Protected under zero-MDR framework</td></tr>
+              <tr><td class="td-amount">B2B / Merchant-to-Merchant (M2M)</td><td>Flat ₹5.00</td><td>₹5</td><td>Wholesale supply-chain &amp; distributor settlements (NPCI proposal)</td></tr>
               <tr><td class="td-amount">Railways / IRCTC</td><td>Flat ₹5.00</td><td>₹5</td><td>Thin-margin / essential sector</td></tr>
               <tr><td class="td-amount">Fuel / Petrol pumps</td><td>Flat ₹5.00</td><td>₹5</td><td>Thin-margin / essential sector</td></tr>
               <tr><td class="td-amount">Telecom &amp; Utilities</td><td>Flat ₹5.00</td><td>₹5</td><td>Thin-margin / essential sector</td></tr>
@@ -523,10 +533,15 @@
             <div class="timeline-date">11 November 2026</div>
             <div class="timeline-text">NPCI notifies Circular OC 242 launching the 'UPI Vyapaar Saksham Scheme', requiring 5% of MDR collections to fund QR &amp; Soundbox subsidies for small merchants.</div>
           </div>
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div class="timeline-date">Mid-November 2026</div>
+            <div class="timeline-text">NPCI Steering Committee clears flat ₹5 MDR proposal for B2B / Merchant-to-Merchant (M2M) supply-chain settlements, easing burden on distributors and wholesalers.</div>
+          </div>
           <div class="timeline-item active">
             <span class="timeline-dot"></span>
-            <div class="timeline-date">November 2026 — Rollout Notification Awaited</div>
-            <div class="timeline-text">0% MDR continues for all transactions while NPCI publishes the final operational circular announcing the specific go-live date.</div>
+            <div class="timeline-date">Late November 2026 — Rollout Notification Awaited</div>
+            <div class="timeline-text">0% MDR remains in active effect across all UPI payments while NPCI, RBI, and the Ministry of Finance review trade representations and finalize the implementation schedule.</div>
           </div>
         </div>
 
@@ -681,7 +696,7 @@
 
         <details class="faq-item"><summary>What is UPI MDR?</summary><div class="faq-body">MDR (Merchant Discount Rate) is the commercial processing fee charged by acquiring banks and payment aggregators to merchants for processing UPI payments. Under the announced framework, it's 0.4% of the transaction amount, capped at ₹300 per transaction. It is a payment ecosystem charge — <strong>not a government tax</strong>.</div></details>
 
-        <details class="faq-item"><summary>When does MDR apply?</summary><div class="faq-body">The 0.4% MDR framework on specified person-to-merchant (P2M) UPI transactions <strong>above ₹2,000</strong> was originally slated for 15 October 2026 and subsequently deferred for the festive season. In November 2026, NPCI issued preparatory scheme circulars (OC 242) and filed Supreme Court affidavits; the final go-live date will take effect upon publication of NPCI's operational notification. Transactions of ₹2,000 or below and P2P transfers remain permanently free.</div></details>
+        <details class="faq-item"><summary>When does MDR apply?</summary><div class="faq-body">The 0.4% MDR framework on specified person-to-merchant (P2M) UPI transactions <strong>above ₹2,000</strong> was deferred from its original October date. In November 2026, NPCI issued preparatory scheme circulars (OC 242) and proposed flat ₹5 relief for B2B supply-chain transfers. The final go-live date will take effect upon publication of NPCI's official circular. Until then, 0% MDR remains in active effect nationwide. Transactions of ₹2,000 or below and all P2P transfers remain permanently free.</div></details>
 
         <details class="faq-item"><summary>How does splitting payments help?</summary><div class="faq-body">MDR is assessed <strong>per single transaction</strong>. By splitting a ₹10,000 bill into 5 payments of ₹1,999 + 1 payment of ₹5, each individual transaction stays below the ₹2,000 threshold — meaning ₹0 MDR per payment. This could save ₹47.20 compared to a single ₹10,000 transaction.</div></details>
 
@@ -697,7 +712,7 @@
 
         <details class="faq-item"><summary>Are small merchants exempt?</summary><div class="faq-body">Yes. Merchants collecting up to <strong>₹1,00,000 per month</strong> via static or dynamic QR codes retain full zero-MDR protection. Eligibility is determined by the acquiring bank or payment aggregator — not by the customer or transaction size alone.</div></details>
 
-        <details class="faq-item"><summary>What about essential sectors (fuel, railways)?</summary><div class="faq-body">Thin-margin and essential sectors — including Railways/IRCTC, fuel pumps, telecom, utilities, insurance, and agriculture — follow a separate <strong>flat ₹5 MDR</strong> per transaction above ₹2,000, instead of the standard 0.4% rate.</div></details>
+        <details class="faq-item"><summary>What about essential sectors and B2B settlements?</summary><div class="faq-body">Thin-margin and essential sectors — including Railways/IRCTC, fuel pumps, telecom, utilities, insurance, agriculture, and B2B/M2M wholesale supply-chain transfers — follow a concessional <strong>flat ₹5 MDR</strong> per transaction above ₹2,000, instead of the standard 0.4% rate.</div></details>
 
         <details class="faq-item"><summary>Does splitting have any practical limits?</summary><div class="faq-body">Yes. Most banks allow 10–20 UPI transactions per day. Very large amounts split into many payments may hit daily bank limits or trigger anti-fraud locks. Each split also requires entering your UPI PIN. Consider whether the MDR savings justify the extra steps.</div></details>
 

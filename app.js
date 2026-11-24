@@ -41,6 +41,8 @@ var PAYMENT_TYPES = {
              notice: '⚠ Capital market rate (0.02%) applies to SEBI-registered brokers, AMCs and DPs. Verify the exact charge with your acquiring bank or the latest NPCI circular NPCI/UPI/2026-27/044.' },
   special: { label: 'Special sector (Fuel/Rail/Telecom)', mode: 'flat', flatFee: 5, threshold: 2000,
              notice: '⚠ Special sector flat ₹5 MDR applies to fuel pumps, IRCTC/Railways, telecom, utility bills, insurance and agricultural inputs for transactions above ₹2,000. Verify with your acquiring bank or NPCI circular.' },
+  b2b:     { label: 'B2B / Merchant-to-Merchant (Wholesale)', mode: 'flat', flatFee: 5, threshold: 2000,
+             notice: '⚠ Proposed NPCI flat ₹5 MDR applies to wholesale supply-chain settlements and merchant-to-merchant (M2M) collections above ₹2,000.' },
   small:   { label: 'Small merchant (≤ ₹1L/month)', mode: 'free', threshold: 2000,
              notice: '✓ Small merchants collecting ≤ ₹1 lakh/month via UPI QR codes (including PM SVANidhi and PM Vishwakarma beneficiaries) are 100% exempt from MDR.' },
   p2p:     { label: 'P2P transfer', mode: 'free', threshold: 999999,
